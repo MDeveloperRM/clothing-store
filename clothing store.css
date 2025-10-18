@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+    box-sizing:border-box ;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+    } 
+    
+    h2{
+        font-size: 150px;
+
+        text-align: center;
+        justify-content: center;
+    }        
+    
+    header{
+        background-color: #d57e7e;
+        color: #e4acac;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    } nav ul{
+        margin-left: 15px;
+        list-style: none;
+        display: flex;
+        gap: 30px;
+       }
+       nav ul li a {
+        color:#c01212;
+        text-decoration: none;
+        font-size: 20px;
+        display: flexbox;
+
+       }
+       nav ul li a :hover{ color: rgb(118, 67, 5);}
+    label{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 400;
+        color: aqua;
+        font-size: 70px;
+        text-align: center;
+        
+    }
+   #fashion{
+     
+    color-scheme: 20px;
+    column-fill: auto;
+    color: #d57e7e;
+       }
+      
+    
+            .hero{
+                
+            right: auto;
+                display: flex;
+             justify-content: center;
+                align-items: center;
+                font-size: 36px;
+                font-weight: bold;
+                text-shadow:2px 2px 6px rgb(0,0,o,0.7) ;
+                
+            }
+            .h4{
+                 position:absolute;
+                 left: 100px;
+                 top: 60px;               
+             text-align: center;
+              width:auto;}
+              a btn{
+                position: absolute;
+                left:80px;
+                top:60px;
+              }  
+
+                
+                
+            
